@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="envelope-wrapper" onclick="toggleEnvelope()">
+            <div class="envelope">
+                <div class="front flap"></div>
+                <div class="front pocket"></div>
+                <div class="letter">
+                    <div class="letter-content">
+                        <img src="hart.png" alt="My Heart" class="my-picture">
+                        <div class="text-section">
+                            <h1 class="title">Happy Valentine's Day!</h1>
+                            <p class="message">To my wonderful friends,</p>
+                            <p class="body-text">
+                                Wishing you a day filled with love, laughter, and chocolate!
+                                Thank you for being such an amazing part of my life.
+                            </p>
+                            <p class="signature">With love,</p>
+                        </div>
+                        <div class="heart-decoration"></div>
+                    </div>
+                </div>
+                <div class="heart-seal"></div>
+            </div>
+            <div class="instruction">Click to Open</div>
+        </div>
+    </div>
+
+    <div class="background-hearts">
+        <div class="bg-heart"></div>
+        <div class="bg-heart"></div>
+        <div class="bg-heart"></div>
+        <div class="bg-heart"></div>
+        <div class="bg-heart"></div>
+        <div class="bg-heart"></div>
+    </div>
+
+    <script>
+        function toggleEnvelope() {
+            const envelope = document.querySelector('.envelope-wrapper');
+            envelope.classList.toggle('open');
+
+            const instruction = document.querySelector('.instruction');
+            if (envelope.classList.contains('open')) {
+                instruction.style.opacity = '0';
+            } else {
+                setTimeout(() => {
+                    instruction.style.opacity = '1';
+                }, 1000);
+            }
+        }
+    </script>
+</body>
+
+</html>
